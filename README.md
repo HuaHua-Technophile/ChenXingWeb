@@ -18,6 +18,12 @@
 | 软件开发、智能集成、技术支持 | 顶部导航的三个服务栏目 | [软件开发](src/views/SoftwareDevView.vue)、[智能集成](src/views/IntelligentIntegrationView.vue)、[技术支持](src/views/TechSupportView.vue) |
 | 工程案例 | 顶部导航或首页「查看所有案例」 | [CasesView.vue](src/views/CasesView.vue) |
 
+## 手机上怎么找服务
+
+<a href="https://huahua-technophile.github.io/ChenXingWeb/"><img src="docs/showcase/mobile.webp" width="270" alt="辰星科技已部署首页的手机截图，页面顶部有折叠菜单"></a>
+
+这是已部署站点的手机截图。从折叠菜单进入服务页，或者点首页的「了解更多」到同页服务区。用同一个浏览器切换主题后再回首页，可以检查主题选择的保存和服务入口在窄屏上的表现。
+
 ## 页面怎么组织
 
 - [App.vue](src/App.vue) 装配全站页头、当前路由页面和页脚。
@@ -43,6 +49,12 @@ pnpm preview
 ```
 
 `pnpm build` 执行类型检查与 Vite 构建。只查类型用 `pnpm type-check`，只生成前端产物用 `pnpm build-only`。
+
+## 改一条案例后怎么验
+
+1. 在 [案例数据](src/assets/cases.json)改一条条目的标题，在本地确认它仍出现在案例页。如果这一条属于首页采用的预览范围，同时检查首页卡片。
+2. 从首页进入服务详情，核对「智能集成」的预选标签页。它经由路由的 tab 参数传给详情组件。
+3. 运行构建并预览，查看新增图是否随打包产出。发布后从首页点击进入，再复制同一路由直接访问并记录 HTTP 状态。
 
 ## Pages 如何发布
 
