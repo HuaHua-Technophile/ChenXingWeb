@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102445">
+  <title>辰星科技门户网站前端 · ChenXingWeb</title>
+  <meta name="description" content="ChenXingWeb 是辰星科技门户网站的 Vue 3 前端项目。通过原站截图了解页面导航、移动端菜单、源码结构与 GitHub Pages 构建方式。">
+  <link rel="canonical" href="https://huahua-technophile.github.io/ChenXingWeb/project-intro/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="辰星科技门户网站前端 · ChenXingWeb">
+  <meta property="og:description" content="看原站，找源码。以真实界面说明服务栏目、案例入口与 Vue 前端部署。">
+  <meta property="og:url" content="https://huahua-technophile.github.io/ChenXingWeb/project-intro/">
+  <meta property="og:image" content="https://huahua-technophile.github.io/ChenXingWeb/project-intro/assets/banner.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="辰星科技门户网站前端介绍横幅，右侧展示原站首页截图">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="辰星科技门户网站前端 · ChenXingWeb">
+  <meta name="twitter:description" content="看原站，找源码。了解站点导航、Vue 页面和 Pages 部署。">
+  <meta name="twitter:image" content="https://huahua-technophile.github.io/ChenXingWeb/project-intro/assets/banner.jpg">
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <a class="skip" href="#content">跳到正文</a>
+  <header class="site-header">
+    <div class="wrap header-layout">
+      <a class="wordmark" href="#top"><span class="emblem" aria-hidden="true">CX</span><span>ChenXing<span class="brand-web">Web</span></span></a>
+      <nav aria-label="介绍页导航">
+        <a href="#preview">页面预览</a>
+        <a href="#source">读源码</a>
+        <a href="#setup">本地运行</a>
+      </nav>
+      <a class="header-repo" href="https://github.com/HuaHua-Technophile/ChenXingWeb">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="content" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-layout">
+        <div class="hero-copy">
+          <p class="project-kind">Vue 3 门户网站前端</p>
+          <h1 id="hero-title">辰星科技<br>门户网站前端</h1>
+          <p class="hero-lede">从首页进入软件开发、智能集成与技术支持，再到工程案例。ChenXingWeb 把这些内容组织在同一套导航里。</p>
+          <div class="actions">
+            <a class="button primary" href="https://huahua-technophile.github.io/ChenXingWeb/">打开原站 <span aria-hidden="true">↗</span></a>
+            <a class="button secondary" href="#preview">先看页面 <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <div class="browser-frame">
+            <div class="frame-bar"><span class="frame-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>GitHub Pages · ChenXingWeb</span></div>
+            <a href="assets/homepage.webp" aria-label="查看原站桌面首页截图">
+              <img src="assets/homepage.webp" width="1440" height="920" fetchpriority="high" alt="原站桌面首页，深蓝电路背景，顶部依次展示公司、服务与案例栏目">
+            </a>
+          </div>
+          <figcaption>现有 GitHub Pages 站点的桌面实拍。点击看原图。</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="preview section" id="preview" aria-labelledby="preview-title">
+      <div class="wrap preview-layout">
+        <div class="preview-copy">
+          <h2 id="preview-title">先沿着原站走一遍</h2>
+          <p class="section-lede">桌面把栏目放在页首，手机用紧凑菜单。两种布局都可以从首页开始，用同一条路线找到服务与案例。</p>
+          <div class="preview-links">
+            <article>
+              <h3>首页的服务板块</h3>
+              <p>在原站首页点「了解更多」，就能看到软件开发、智能集成和技术支持的概览。</p>
+            </article>
+            <article>
+              <h3>首页的案例入口</h3>
+              <p>向下滚动到工程案例可看预览，也可以用顶部导航打开案例页，查看源码中的案例清单。</p>
+            </article>
+          </div>
+          <div class="preview-actions">
+            <a class="inline-link" href="https://huahua-technophile.github.io/ChenXingWeb/">打开原站首页 <span aria-hidden="true">↗</span></a>
+            <a class="inline-link" href="#source">这些入口在源码哪里 <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <figure class="mobile-figure">
+          <a href="assets/mobile.webp" aria-label="查看原站手机首页截图">
+            <img src="assets/mobile.webp" width="390" height="800" alt="原站手机首页，顶端有站点标识、主题切换和折叠菜单，正文显示首页文案" loading="lazy" decoding="async">
+          </a>
+          <figcaption>原站手机布局。同一首页保留独立的菜单与主题入口。</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="source section" id="source" aria-labelledby="source-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2 id="source-title">沿页面读源码</h2>
+          <p>先找到标题与入口，再看路由和公共界面。每一层都能直接打开对应文件。</p>
+        </div>
+        <div class="source-grid">
+          <article>
+            <h3>首页与案例目录</h3>
+            <p>首页组织服务摘要和案例入口。案例页单独定义展示内容和列表。</p>
+            <ul>
+              <li><a href="https://github.com/HuaHua-Technophile/ChenXingWeb/blob/main/src/views/HomeView.vue"><code>HomeView.vue</code> <span aria-hidden="true">↗</span></a></li>
+              <li><a href="https://github.com/HuaHua-Technophile/ChenXingWeb/blob/main/src/views/CasesView.vue"><code>CasesView.vue</code> <span aria-hidden="true">↗</span></a></li>
+            </ul>
+          </article>
+          <article>
+            <h3>栏目切换</h3>
+            <p>Vue Router 给服务、案例等栏目分配独立路由，按需加载各页面组件。站点使用 history 模式。</p>
+            <ul>
+              <li><a href="https://github.com/HuaHua-Technophile/ChenXingWeb/blob/main/src/router/index.ts"><code>src/router/index.ts</code> <span aria-hidden="true">↗</span></a></li>
+              <li><a href="https://github.com/HuaHua-Technophile/ChenXingWeb/tree/main/src/views"><code>src/views/</code> <span aria-hidden="true">↗</span></a></li>
+            </ul>
+          </article>
+          <article>
+            <h3>导航与主题</h3>
+            <p>页首导航为不同屏宽提供菜单。主题组件切换明暗，并把选择保存在当前浏览器。</p>
+            <ul>
+              <li><a href="https://github.com/HuaHua-Technophile/ChenXingWeb/blob/main/src/components/Header.vue"><code>Header.vue</code> <span aria-hidden="true">↗</span></a></li>
+              <li><a href="https://github.com/HuaHua-Technophile/ChenXingWeb/blob/main/src/components/ThemeToggle.vue"><code>ThemeToggle.vue</code> <span aria-hidden="true">↗</span></a></li>
+            </ul>
+          </article>
+        </div>
+        <div class="source-example">
+          <div>
+            <h3>一次点击，怎样落到对应分组？</h3>
+            <p>首页服务卡片跳到智能集成时带上 <code>tab</code> 参数，目标页面读取它，打开相应的方案分组。首页与案例页则共用同一份案例资料，首页从中挑出三条预览。</p>
+          </div>
+          <ul>
+            <li><a href="https://github.com/HuaHua-Technophile/ChenXingWeb/blob/main/src/views/IntelligentIntegrationView.vue">集成页怎样取分组 <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://github.com/HuaHua-Technophile/ChenXingWeb/blob/main/src/assets/cases.json">查看共用案例资料 <span aria-hidden="true">↗</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="setup section" id="setup" aria-labelledby="setup-title">
+      <div class="wrap setup-layout">
+        <div>
+          <h2 id="setup-title">在本地打开站点</h2>
+          <p class="section-lede">与仓库工作流对齐，可使用 Node.js 22 和 pnpm 10。在仓库根目录安装依赖后，打开开发命令给出的地址。</p>
+          <a class="inline-link" href="https://github.com/HuaHua-Technophile/ChenXingWeb/blob/main/README.md#本地开发">README 里的本地开发说明 <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="terminal">
+          <p>仓库根目录</p>
+          <pre><code>pnpm install --frozen-lockfile
+pnpm dev</code></pre>
+          <div class="terminal-production">
+            <span>构建并预览</span>
+            <pre><code>pnpm build
+pnpm preview</code></pre>
+          </div>
+        </div>
+      </div>
+      <div class="wrap deployment">
+        <details>
+          <summary>GitHub Pages 上，为什么建议从首页进入栏目？</summary>
+          <p>工作流把应用部署在 <code>/ChenXingWeb/</code>，并提供 <code>404.html</code> 作为 history 路由的回退。直接访问某些栏目可由前端渲染，但 HTTP 响应可能仍为 404。从原站首页点导航可在应用内切换；此项目介绍页是独立的静态入口。</p>
+          <a class="inline-link" href="https://github.com/HuaHua-Technophile/ChenXingWeb/blob/main/.github/workflows/deploy.yml">查看 Pages 工作流 <span aria-hidden="true">↗</span></a>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-layout">
+      <a class="wordmark" href="#top"><span class="emblem" aria-hidden="true">CX</span><span>ChenXingWeb</span></a>
+      <nav aria-label="项目链接">
+        <a href="https://huahua-technophile.github.io/ChenXingWeb/">原站</a>
+        <a href="https://github.com/HuaHua-Technophile/ChenXingWeb/blob/main/README.md">README</a>
+        <a href="https://github.com/HuaHua-Technophile/ChenXingWeb">项目仓库</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
