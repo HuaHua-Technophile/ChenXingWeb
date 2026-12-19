@@ -2,6 +2,43 @@
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
+    <meta name="color-scheme" content="only light">
+    <meta name="darkreader-lock">
+    <style>
+      :root { color-scheme: only light !important }
+      :root[data-bs-theme="dark"] { color-scheme: only dark !important; background: #111b22; color: #eef4f6 }
+
+      :root[data-bs-theme="dark"] {
+        --ink:#eff6f5; --paper:#111b22; --copy:#ccdae5; --soft:#c3d7cf; --quiet:#c3d7cf;
+        --rule:#536672; --line:#627773; --cream:#192c2c; --pale:#1a293c; --tone:#192c2c;
+      }
+
+      [data-bs-theme="dark"] { --white:#122134; --blue:#b1cfff }
+      [data-bs-theme="dark"] :is(.source-example,.skip) { background:#20334d }
+      [data-bs-theme="dark"] :is(.preview-links h3,.inline-link,.source-grid a,.source-example a) { color:#b1cfff }
+    </style>
+    <script>
+      (() => {
+        const key = "ChenXingWeb-appearance"
+        const root = document.documentElement
+        const system = matchMedia("(prefers-color-scheme: dark)")
+        const scheme = document.querySelector('meta[name="color-scheme"]')
+        let choice
+        try { choice = localStorage.getItem(key) } catch {}
+        function apply() {
+          const mode = ["light", "dark"].includes(choice) ? choice : system.matches ? "dark" : "light"
+          root.dataset.bsTheme = mode
+          scheme.content = "only " + mode
+        }
+        apply()
+        system.addEventListener("change", apply)
+        window.addEventListener("portal-theme", event => {
+          choice = event.detail
+          try { localStorage.setItem(key, choice) } catch {}
+          apply()
+        })
+      })()
+    </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#102445">
   <title>辰星科技门户网站前端 · ChenXingWeb</title>
@@ -171,5 +208,8 @@ pnpm preview</code></pre>
       </nav>
     </div>
   </footer>
-</body>
+  <button type="button" aria-label="切换深浅主题"
+      style="position:fixed;right:12px;bottom:max(12px,env(safe-area-inset-bottom));border:1px solid currentColor;border-radius:50%;width:42px;height:42px;background:Canvas;color:CanvasText;font-size:22px;cursor:pointer;z-index:1050"
+      onclick="window.dispatchEvent(new CustomEvent('portal-theme',{detail:document.documentElement.dataset.bsTheme==='dark'?'light':'dark'}))">◐</button>
+  </body>
 </html>

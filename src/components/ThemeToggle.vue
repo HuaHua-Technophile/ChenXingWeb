@@ -1,41 +1,17 @@
 <script setup lang="ts">
-import { ref, onMounted } from 'vue'
+import { ref, onUnmounted } from 'vue'
 
-// 主题模式控制
-const isDarkMode = ref(false)
-
-// 切换深色/浅色模式
-const toggleTheme = () => {
-  isDarkMode.value = !isDarkMode.value
-  if (isDarkMode.value) {
-    document.documentElement.setAttribute('data-bs-theme', 'dark')
-    localStorage.setItem('theme', 'dark')
-  } else {
-    document.documentElement.setAttribute('data-bs-theme', 'light')
-    localStorage.setItem('theme', 'light')
-  }
-}
-
-// 组件挂载时初始化主题
-onMounted(() => {
-  // 先检查本地存储的主题设置
-  const savedTheme = localStorage.getItem('theme')
-  if (savedTheme === 'dark') {
-    isDarkMode.value = true
-    document.documentElement.setAttribute('data-bs-theme', 'dark')
-  } else if (savedTheme === 'light') {
-    isDarkMode.value = false
-    document.documentElement.setAttribute('data-bs-theme', 'light')
-  } else {
-    // 如果没有保存的主题设置，则检查用户偏好
-    const prefersDarkMode =
-      window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
-    if (prefersDarkMode) {
-      isDarkMode.value = true
-      document.documentElement.setAttribute('data-bs-theme', 'dark')
-    }
-  }
+const root = document.documentElement
+const isDarkMode = ref(root.dataset.bsTheme === 'dark')
+const observer = new MutationObserver(() => {
+  isDarkMode.value = root.dataset.bsTheme === 'dark'
 })
+observer.observe(root, { attributes: true, attributeFilter: ['data-bs-theme'] })
+onUnmounted(() => observer.disconnect())
+
+const toggleTheme = () => {
+  window.dispatchEvent(new CustomEvent('portal-theme', { detail: isDarkMode.value ? 'light' : 'dark' }))
+}
 </script>
 
 <template>
