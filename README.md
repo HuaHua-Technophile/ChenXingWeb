@@ -1,6 +1,6 @@
 <p align="center">
   <a href="#先从首页看一遍">
-    <img src="docs/showcase/readme-overview-v3.jpg" alt="辰星科技门户桌面与手机的首页实拍。桌面显示顶栏导航，手机显示折叠菜单和主题切换入口。" width="960">
+    <img src="https://cdn.jsdelivr.net/gh/HuaHua-Technophile/ChenXingWeb@main/docs/showcase/readme-overview-v3.jpg" alt="辰星科技门户桌面与手机的首页实拍。桌面显示顶栏导航，手机显示折叠菜单和主题切换入口。" width="960">
   </a>
 </p>
 
