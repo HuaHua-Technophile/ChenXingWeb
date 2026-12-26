@@ -12,10 +12,11 @@
   <a href="#guide-6"><img alt="GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-7250bd?style=flat-square"></a>
 </div>
 
-<table>
-<tr><td>
+<div align="center">
 
 韶关市辰星信息技术有限公司的门户前端。**首页连接服务和案例，详情页展开各自内容。** 桌面能直达软件开发、智能集成和技术支持，手机通过折叠菜单找到同一批入口。
+
+</div>
 
 <div align="center">
 
@@ -23,10 +24,11 @@
 
 </div>
 
-</td></tr>
-</table>
+<div align="center">
 
 <sub>两张实拍来自同一个已发布首页，分别展示桌面和手机入口。</sub>
+
+</div>
 
 <a name="先从首页看一遍"></a>
 
@@ -34,7 +36,11 @@
 
 **跟随这条路径**　桌面首页 → 了解更多 → 服务卡片 → 相应详情，再返回首页进入案例列表。
 
-[![辰星科技网站首页实拍，可见顶部导航和首屏的「了解更多」入口](docs/showcase/homepage.webp)](https://huahua-technophile.github.io/ChenXingWeb/)
+<div align="center">
+
+[![辰星科技网站首页实拍，可见顶部导航和首屏的「了解更多」入口](https://cdn.jsdelivr.net/gh/HuaHua-Technophile/ChenXingWeb@main/docs/showcase/homepage.webp)](https://huahua-technophile.github.io/ChenXingWeb/)
+
+</div>
 
 打开站点后，点「了解更多」进入首页服务区。也可以从顶部直接选择服务，再经首页预览或顶部导航进入案例。
 
@@ -48,7 +54,11 @@
 
 ## 📱 手机上怎么找服务
 
-<a href="docs/showcase/mobile.webp"><img src="docs/showcase/mobile.webp" width="280" alt="辰星科技网站手机首页实拍，右上角显示折叠菜单与主题切换入口"></a>
+<div align="center">
+
+<a href="https://cdn.jsdelivr.net/gh/HuaHua-Technophile/ChenXingWeb@main/docs/showcase/mobile.webp"><img src="https://cdn.jsdelivr.net/gh/HuaHua-Technophile/ChenXingWeb@main/docs/showcase/mobile.webp" width="280" alt="辰星科技网站手机首页实拍，右上角显示折叠菜单与主题切换入口"></a>
+
+</div>
 
 点图查看原尺寸。实际操作时先打开折叠菜单进入服务页，再回首页试一次「了解更多」。切换亮暗主题后，刷新页面，检查同一个浏览器是否记住选择。
 
