@@ -1,20 +1,30 @@
-<a name="辰星科技网站前端--chenxingweb"></a>
-
-<a name="辰星科技门户前端"></a>
-
-# 🌐 辰星科技门户
-
 <p align="center">
   <a href="#先从首页看一遍">
     <img src="docs/showcase/readme-overview-v3.jpg" alt="辰星科技门户桌面与手机的首页实拍。桌面显示顶栏导航，手机显示折叠菜单和主题切换入口。" width="960">
   </a>
 </p>
 
+<h1 align="center"><a name="辰星科技网站前端--chenxingweb"></a><a name="辰星科技门户前端"></a><a name="-辰星科技门户"></a>🌐 辰星科技门户</h1>
+
+<div align="center">
+  <a href="#guide-4"><img alt="Vue" src="https://img.shields.io/badge/Vue-6252ac?style=flat-square"></a>
+  <a href="#guide-2"><img alt="移动导航" src="https://img.shields.io/badge/%E7%A7%BB%E5%8A%A8%E5%AF%BC%E8%88%AA-087c90?style=flat-square"></a>
+  <a href="#guide-6"><img alt="GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-7250bd?style=flat-square"></a>
+</div>
+
+<table>
+<tr><td>
+
 韶关市辰星信息技术有限公司的门户前端。**首页连接服务和案例，详情页展开各自内容。** 桌面能直达软件开发、智能集成和技术支持，手机通过折叠菜单找到同一批入口。
 
-[**打开门户**](https://huahua-technophile.github.io/ChenXingWeb/) · [手机布局](#手机上怎么找服务)
+<div align="center">
 
-[项目说明](https://huahua-technophile.github.io/ChenXingWeb/project-intro/) · [本地开发](#本地开发) · [核对案例](#改一条案例后怎么验)
+[**打开门户**](https://huahua-technophile.github.io/ChenXingWeb/) · [手机布局](#手机上怎么找服务)<br>[项目说明](https://huahua-technophile.github.io/ChenXingWeb/project-intro/) · [本地开发](#本地开发) · [核对案例](#改一条案例后怎么验)
+
+</div>
+
+</td></tr>
+</table>
 
 <sub>两张实拍来自同一个已发布首页，分别展示桌面和手机入口。</sub>
 
@@ -34,6 +44,8 @@
 
 <a name="手机上怎么找服务"></a>
 
+<a name="guide-2"></a>
+
 ## 📱 手机上怎么找服务
 
 <a href="docs/showcase/mobile.webp"><img src="docs/showcase/mobile.webp" width="280" alt="辰星科技网站手机首页实拍，右上角显示折叠菜单与主题切换入口"></a>
@@ -50,6 +62,8 @@
 - [Header.vue](src/components/Header.vue) 维护桌面导航和折叠菜单，[ThemeToggle.vue](src/components/ThemeToggle.vue) 管理亮暗主题。
 
 <a name="本地开发"></a>
+
+<a name="guide-4"></a>
 
 ## 🛠️ 本地开发
 
@@ -80,6 +94,8 @@ pnpm preview
 3. **直接访问。** 发布后从首页点进案例，再用新标签直接打开地址，把两种方式的 HTTP 状态一起记下来。
 
 <a name="pages-如何发布"></a>
+
+<a name="guide-6"></a>
 
 ## 🚀 Pages 如何发布
 
